@@ -1,0 +1,11 @@
+Build an app called EraseBG. The app removes backgrounds from images automatically and produces clean, high-quality cutouts ready for use in professional designs, thumbnails, and e-commerce listings.
+The app should take one main input from the user:
+(1) an uploaded image file (portrait, product, or object).
+Based on this input, the app should:
+Automatically detect the main subject (person, object, or product) and cleanly separate it from the background.
+Remove the background completely or replace it with a transparent background (PNG format).
+Maintain original image quality and details with sharp edges and smooth outlines.
+Support optional background replacement with a solid color or gradient (user-selectable).
+Output the final image in high resolution (minimum 2048x2048 px) with transparent or replaced background.
+The app’s design style should be simple, fast, and intuitive — optimized for creators, photographers, designers, and marketers. The user interface should emphasize drag-and-drop upload, instant processing, and one-click download.
+The result should look professional, realistic, and clean — ready for thumbnails, digital art, or marketing visuals.
